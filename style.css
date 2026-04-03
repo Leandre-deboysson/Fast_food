@@ -1,0 +1,313 @@
+/* ============ ÉTAPE 9 : VARIABLES ET BASE ============ */
+
+/* Importation des polices Google */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;700;900&display=swap');
+
+/* Importation des fichiers composants */
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* VARIABLES : couleurs du site */
+:root {
+  --rouge: #E63946;
+  --jaune: #FFB703;
+  --noir:  #1A1A2E;
+  --blanc: #FFFFFF;
+  --gris:  #F5F5F0;
+}
+
+/* BASE : reset et police par défaut */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: var(--gris);
+  color: var(--noir);
+}
+
+a {
+  text-decoration: none;
+}
+
+
+/* ============ ÉTAPE 10 : NAVIGATION ET HÉRO ============ */
+
+/* NAVIGATION */
+nav {
+  position: fixed;       /* reste en haut quand on défile */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 48px;
+  height: 70px;
+  background: rgba(26, 26, 46, 0.92);
+  border-bottom: 2px solid var(--rouge);
+}
+
+.nav-logo {
+  font-family: 'Bebas Neue';
+  font-size: 28px;
+  color: var(--blanc);
+}
+
+.nav-logo span {
+  color: var(--jaune);
+}
+
+.nav-liens {
+  display: flex;
+  gap: 36px;
+  list-style: none;
+}
+
+.nav-liens a {
+  color: var(--blanc);
+  font-weight: 600;
+}
+
+.nav-liens a:hover {
+  color: var(--jaune);
+}
+
+/* SECTION HÉRO */
+.hero {
+  min-height: 100vh;     /* toute la hauteur de l'écran */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 24px 60px;
+  /* image de fond avec filtre sombre */
+  background-image:
+    linear-gradient(rgba(26, 26, 46, 0.7), rgba(230, 57, 70, 0.4)),
+    url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1600');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: var(--jaune);
+  color: var(--noir);
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-weight: 900;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.hero-contenu {
+  max-width: 800px;
+}
+
+.hero-titre {
+  font-family: 'Bebas Neue';
+  font-size: clamp(60px, 10vw, 110px);
+  color: var(--blanc);
+  line-height: 1;
+  margin: 16px 0;
+}
+
+.hero-titre span {
+  color: var(--jaune);
+}
+
+.hero-slogan {
+  font-size: 22px;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 36px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: var(--rouge);
+  color: var(--blanc);
+  padding: 14px 36px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.hero-btn:hover {
+  background: #c1121f;
+}
+
+
+/* ============ ÉTAPE 11 : SERVICES ============ */
+
+.services {
+  padding: 100px 48px;
+  background: var(--blanc);
+}
+
+.section-entete {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-titre {
+  font-family: 'Bebas Neue';
+  font-size: 48px;
+}
+
+/* Grille 3 colonnes */
+.services-grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* 3 colonnes égales */
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Chaque carte */
+.carte-service {
+  background: var(--gris);
+  border-radius: 20px;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.3s;
+}
+
+.carte-service:hover {
+  transform: translateY(-6px);
+}
+
+.carte-icone {
+  font-size: 48px;
+}
+
+.carte-titre {
+  font-family: 'Bebas Neue';
+  font-size: 28px;
+}
+
+.carte-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555;
+  flex: 1;   /* pousse le bouton en bas */
+}
+
+/* Boutons colorés dans les cartes */
+.carte-lien {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+
+.carte-lien:hover {
+  transform: scale(1.05);
+}
+
+.lien-rouge {
+  background: var(--rouge);
+  color: var(--blanc);
+}
+
+.lien-jaune {
+  background: var(--jaune);
+  color: var(--noir);
+}
+
+.lien-noir {
+  background: var(--noir);
+  color: var(--blanc);
+}
+
+
+/* ============ ÉTAPE 12 : FORMULAIRE ET FOOTER ============ */
+
+/* SECTION FORMULAIRE */
+.formulaire-section {
+  padding: 100px 48px;
+  background: var(--noir);
+}
+
+.formulaire-section .section-titre {
+  color: var(--blanc);
+}
+
+.formulaire-boite {
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--blanc);
+  border-radius: 24px;
+  padding: 48px;
+}
+
+.champ {
+  margin-bottom: 20px;
+}
+
+.champ label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: #888;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  width: 100%;
+  padding: 14px 18px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 12px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15px;
+}
+
+.champ input:focus,
+.champ select:focus {
+  border-color: var(--rouge);
+  outline: none;
+}
+
+.btn-envoyer {
+  width: 100%;
+  padding: 16px;
+  background: var(--rouge);
+  color: var(--blanc);
+  border: none;
+  border-radius: 12px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-envoyer:hover {
+  background: #c1121f;
+}
+
+/* FOOTER */
+footer {
+  background: #0f0f1a;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  padding: 28px;
+  font-size: 14px;
+}
+
+footer span {
+  color: var(--rouge);
+  font-weight: 700;
+}

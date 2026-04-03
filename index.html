@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <!-- polices Google : Bebas Neue (titres) + Nunito (texte) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+
+  <!-- ton fichier CSS principal -->
+  <link rel="stylesheet" href="CSS/style.css">
+
+  <!-- encodage des accents français -->
+  <meta charset="UTF-8">
+
+  <!-- adapte le site au mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fast Food Léandre</title>
+</head>
+
+<body>
+
+  <!-- ============ ÉTAPE 5 : NAVIGATION ============ -->
+  <nav>
+    <div class="nav-logo"><span>Fast</span>Food</div>
+    <ul class="nav-liens">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#commande">Commander</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ ÉTAPE 6 : SECTION HÉRO ============ -->
+  <section class="hero" id="accueil">
+    <div class="hero-contenu">
+      <span class="hero-badge">🍔 Ouvert 7j/7</span>
+      <h1 class="hero-titre">
+        Bonjour <span>Léandre</span>
+      </h1>
+      <p class="hero-slogan">Le meilleur fast-food du Nord</p>
+      <a href="#commande" class="hero-btn">Commander maintenant</a>
+    </div>
+  </section>
+
+  <!-- ============ ÉTAPE 7 : SECTION SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="section-entete">
+      <h2 class="section-titre">Nos Services</h2>
+    </div>
+
+    <div class="services-grille">
+
+      <!-- Carte 1 : Commande en ligne -->
+      <div class="carte-service rouge">
+        <div class="carte-icone">📱</div>
+        <h3 class="carte-titre">Commande en ligne</h3>
+        <p class="carte-desc">Commandez vos burgers depuis notre site.</p>
+        <a href="#commande" class="carte-lien lien-rouge">Commandez</a>
+      </div>
+
+      <!-- Carte 2 : Événements -->
+      <div class="carte-service jaune">
+        <div class="carte-icone">🎉</div>
+        <h3 class="carte-titre">Événements</h3>
+        <p class="carte-desc">Réservez pour vos soirées et anniversaires.</p>
+        <a href="#commande" class="carte-lien lien-jaune">Événement</a>
+      </div>
+
+      <!-- Carte 3 : Sponsoring -->
+      <div class="carte-service noir">
+        <div class="carte-icone">🤝</div>
+        <h3 class="carte-titre">Sponsoring</h3>
+        <p class="carte-desc">On soutient les talents du Nord.</p>
+        <a href="#commande" class="carte-lien lien-noir">Sponsoring</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ ÉTAPE 8 : FORMULAIRE + FOOTER ============ -->
+  <section class="formulaire-section" id="commande">
+    <div class="section-entete">
+      <h2 class="section-titre">Commander en ligne</h2>
+    </div>
+    <div class="formulaire-boite">
+      <form action="#" method="POST">
+
+        <div class="champ">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Léandre" required>
+        </div>
+
+        <div class="champ">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="email@exemple.com" required>
+        </div>
+
+        <div class="champ">
+          <label for="menu">Votre menu</label>
+          <select id="menu" name="menu" required>
+            <option value="">-- Choisissez --</option>
+            <option>🍔 Burger Classic – 9,90€</option>
+            <option>🍗 Wrap Poulet – 10,50€</option>
+            <option>🥗 Menu Végétarien – 9,50€</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-envoyer">
+          Envoyer ma commande
+        </button>
+
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 <span>FastFood Léandre</span> · Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
